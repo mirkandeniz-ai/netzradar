@@ -20,7 +20,11 @@
       "sharp": ">=0.35.5",
       "source-map-js": ">=1.2.2",
       "brace-expansion@1": "^1.1.21",
-      "brace-expansion@5": "^5.0.12"
+      "brace-expansion@5": "^5.0.12",
+      "cross-spawn@7": "^7.1.2",
+      "minimatch@11": "^11.0.13",
+      "semver@7": "^7.8.6",
+      "vite": "^8.4.4"
     },
     "onlyBuiltDependencies": [
       "esbuild",
