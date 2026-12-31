@@ -1,6 +1,7 @@
 "use client";
 
 import { type CSSProperties, useEffect, useRef, useState } from "react";
+import { Monogram } from "./Monogram";
 import { PORTFOLIO_TRANSITION_MS, type TransitionDestination, transitionDestination } from "./transition";
 
 const RESET_MS = 8000;
@@ -68,7 +69,8 @@ export function PortfolioTransition() {
       style={{ "--x": `${Math.round(target.x)}px`, "--y": `${Math.round(target.y)}px` } as CSSProperties}
     >
       <div className="relative flex flex-col items-center px-6 text-center">
-        <p className="portfolio-transition-eyebrow eyebrow">{target.eyebrow}</p>
+        <Monogram className="portfolio-transition-mark" />
+        <p className="portfolio-transition-eyebrow eyebrow mt-6">{target.eyebrow}</p>
         <p className="portfolio-transition-name display mt-4 text-[clamp(2.75rem,9vw,5rem)] leading-none text-ivory">
           {target.title}
           {target.accent ? (
@@ -78,7 +80,10 @@ export function PortfolioTransition() {
             </>
           ) : null}
         </p>
-        <span className="portfolio-transition-line mt-7 block h-px w-56 bg-linear-to-r from-gold/0 via-gold to-gold/0" />
+        <span className="relative mt-7 block h-px w-64">
+          <span className="portfolio-transition-line block h-px w-full bg-linear-to-r from-gold/0 via-gold to-gold/0" />
+          <span className="portfolio-transition-spark" />
+        </span>
         <p className="portfolio-transition-host mt-5 text-sm tracking-[0.04em] text-navy-300">{target.host}</p>
       </div>
     </div>

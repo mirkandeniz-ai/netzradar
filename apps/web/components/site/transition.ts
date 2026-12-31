@@ -1,6 +1,6 @@
 import { PORTFOLIO_LABEL, PORTFOLIO_URL, PROJECTS } from "@/lib/site";
 
-export const PORTFOLIO_TRANSITION_MS = 560;
+export const PORTFOLIO_TRANSITION_MS = 920;
 
 export interface TransitionDestination {
   eyebrow: string;
