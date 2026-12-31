@@ -47,7 +47,7 @@ apps/web/                             Next.js-App (Paket web)
                                       HeroBackdrop, ProjectHero, SectionHeader, StatusPage, LegalNav, Shell, ExternalMark
                                       (ExternalMark, ArrowMark), buttons.ts, cx.ts,
                                       motif.tsx (HeroOrnament), netMotif.ts, PortfolioTransition (Client, + transition.ts:
-                                      Überleitung von 560 ms bei Links zu mirkandeniz.de und den Schwesterprojekten, dann
+                                      Überleitung von 920 ms bei Links zu mirkandeniz.de und den Schwesterprojekten, dann
                                       echter Klick wegen noreferrer; nicht bei reduzierter Bewegung oder Zusatztasten;
                                       setzt data-transition-ready an <html>, darauf warten die E2E-Tests)
   components/ExternalLink.tsx         externer Link mit rel="noopener noreferrer" und sr-only „(externe Seite)“
