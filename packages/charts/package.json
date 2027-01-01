@@ -14,17 +14,17 @@
     "lint": "eslint src"
   },
   "dependencies": {
-    "recharts": "^3.11.2"
+    "recharts": "^3.11.3"
   },
   "peerDependencies": {
     "react": "^19"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
-    "@types/react": "^19.3.3",
-    "eslint": "^10.16.0",
+    "@types/react": "^19.3.4",
+    "eslint": "^10.17.0",
     "react": "^19.3.1",
     "typescript": "^6.0.3",
-    "typescript-eslint": "^8.74.0"
+    "typescript-eslint": "^8.79.0"
   }
 }
